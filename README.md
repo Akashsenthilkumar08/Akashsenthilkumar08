@@ -3,13 +3,26 @@
 <div align="center">
 
 <a href="https://github.com/Akashsenthilkumar08">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.svg">
-    <img src="./profile/cards/hero-light.svg" width="100%" alt="Akash S — Full Stack Developer from Coimbatore, India">
-  </picture>
+  <img src="./profile/cards/portrait-animated.svg" width="100%" alt="Akash S — Full Stack Developer, animated red and blue pixel portrait">
 </a>
 
+**Full Stack Developer · Coimbatore, India**
+
+[GitHub](https://github.com/Akashsenthilkumar08) · [Repositories](https://github.com/Akashsenthilkumar08?tab=repositories) · [Email](mailto:kit25csebakash@gmail.com)
+
 </div>
+
+---
+
+## 📊 GitHub Contribution Heatmap
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/ff3030/Akashsenthilkumar08" width="100%" alt="Akash's GitHub contribution heatmap in red">
+
+</div>
+
+---
 
 ## About Me
 
