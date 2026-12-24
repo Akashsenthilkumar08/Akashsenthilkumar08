@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/Akashsenthilkumar08">
-  <img src="./profile/cards/portrait-animated.svg" width="100%" alt="Akash S — Full Stack Developer, animated red and blue pixel portrait">
+  <img src="./Neon%20Red%20Pixel%20Portrait.png" width="420" alt="Akash S — his uploaded neon red pixel portrait">
 </a>
 
 **Full Stack Developer · Coimbatore, India**
