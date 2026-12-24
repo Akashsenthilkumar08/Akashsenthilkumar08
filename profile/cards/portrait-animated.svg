@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+<title id="title">Akash S — Full Stack Developer</title>
+<desc id="desc">Akash's own neon red pixel portrait on the left, changing from red to blue every five seconds, with name and developer profile on the right.</desc>
+<rect width="960" height="440" rx="16" fill="#0d1117" stroke="#30363d"/>
+<g class="portrait">
+  <image href="../../Neon%20Red%20Pixel%20Portrait.png" x="20" y="18" width="430" height="404" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+  <text x="490" y="118" fill="#f0f6fc" font-size="48" font-weight="700">AKASH S</text>
+  <text x="492" y="164" fill="#ff3030" font-size="21">FULL STACK DEVELOPER</text>
+  <text x="492" y="198" fill="#a1a1aa" font-size="17">Coimbatore, India</text>
+  <g class="accent">
+    <rect x="492" y="224" width="14" height="14" rx="2"/><rect x="512" y="224" width="14" height="14" rx="2"/>
+    <rect x="532" y="224" width="14" height="14" rx="2"/><rect x="552" y="224" width="14" height="14" rx="2"/>
+    <rect x="572" y="224" width="14" height="14" rx="2"/><rect x="592" y="224" width="14" height="14" rx="2"/>
+    <rect x="612" y="224" width="14" height="14" rx="2"/><rect x="632" y="224" width="14" height="14" rx="2"/>
+    <rect x="652" y="224" width="14" height="14" rx="2"/><rect x="672" y="224" width="14" height="14" rx="2"/>
+    <rect x="692" y="224" width="14" height="14" rx="2"/><rect x="712" y="224" width="14" height="14" rx="2"/>
+    <rect x="732" y="224" width="14" height="14" rx="2"/><rect x="752" y="224" width="14" height="14" rx="2"/>
+    <rect x="772" y="224" width="14" height="14" rx="2"/><rect x="792" y="224" width="14" height="14" rx="2"/>
+  </g>
+  <text x="492" y="282" fill="#f0f6fc" font-size="17">BUILDING AIVIS / LEARNING RAG</text>
+  <text x="492" y="316" fill="#a1a1aa" font-size="13">HTML · CSS · JS · REACT · NODE</text>
+  <text x="492" y="340" fill="#a1a1aa" font-size="13">PYTHON · JAVA · GIT · CLOUD</text>
+  <text x="492" y="388" fill="#8b949e" font-size="12">RED ↔ BLUE PIXEL PORTRAIT</text>
+</g>
+<style>
+.portrait { opacity:1; animation:appear 1.2s ease-out both, colour-cycle 10s steps(1,end) 1.2s infinite; }
+.accent { fill:#ff3030; animation:accent-cycle 10s steps(1,end) infinite; }
+@keyframes appear { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@keyframes colour-cycle { 0%,49.99% { filter:hue-rotate(0deg) saturate(1); } 50%,100% { filter:hue-rotate(220deg) saturate(1.3); } }
+@keyframes accent-cycle { 0%,49.99% { fill:#ff3030; } 50%,100% { fill:#3399ff; } }
+@media (prefers-reduced-motion: reduce) { .portrait,.accent { animation:none; } .portrait { filter:none; opacity:1; } .accent { fill:#ff3030; } }
+</style>
+</svg>
